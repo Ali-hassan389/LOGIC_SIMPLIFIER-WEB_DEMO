@@ -1,5 +1,5 @@
 # Discrete Structures Workbench
-
+https://ali-hassan389.github.io/LOGIC_SIMPLIFIER-WEB_DEMO/
 Interactive React + TypeScript web application ported from Abdur Rehman and Ali's C++ Discrete Structures Semester Project (`LOGIC_LAW_SIMPLIFIER`).
 
 ## Modules
