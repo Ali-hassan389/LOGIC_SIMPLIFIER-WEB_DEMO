@@ -1,0 +1,5 @@
+{
+  "name": "Discrete Structures Workbench",
+  "description": "Interactive Logic Law Simplifier, Rules of Inference Tester, and Graph Theory Analyzer (Bipartite, Hamiltonian, and Kruskal MST) migrated from Abdur Rehman and Ali's C++ Discrete Structures Semester Project.",
+  "requestFramePermissions": []
+}

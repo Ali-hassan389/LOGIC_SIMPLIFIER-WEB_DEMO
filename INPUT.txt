@@ -1,0 +1,15 @@
+
+Question 1(a)
+
+((p ∧ p) ∨ (q ∧ ¬q)) ↔ ((p ∨ q) ∧ (p ∨ ¬q))
+
+((p&p)|(q&!q))=((p|q)&(p|!q))
+
+Question 1(b)
+
+
+ p → q
+ q → r
+ r → s
+p
+Conclusion: s
